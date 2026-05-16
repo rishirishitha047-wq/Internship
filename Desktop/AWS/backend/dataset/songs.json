@@ -1,0 +1,72 @@
+{
+  "Happy": [
+    {"title": "Happy", "artist": "Pharrell Williams", "album": "G I R L", "url": "https://open.spotify.com/track/60nZcImufyMA1MKQY3dcCH", "cover": null},
+    {"title": "Can't Stop the Feeling!", "artist": "Justin Timberlake", "album": "Trolls OST", "url": "https://open.spotify.com/track/1WkMMavIMc4JZ8cfMmxHkI", "cover": null},
+    {"title": "Uptown Funk", "artist": "Mark Ronson ft. Bruno Mars", "album": "Uptown Special", "url": "https://open.spotify.com/track/32OlwWuMpZ6b0aN2RZOeMS", "cover": null},
+    {"title": "Good as Hell", "artist": "Lizzo", "album": "Cuz I Love You", "url": "https://open.spotify.com/track/6KgBpzTuTRPebChN0VTyzV", "cover": null},
+    {"title": "Walking on Sunshine", "artist": "Katrina and the Waves", "album": "Walking on Sunshine", "url": null, "cover": null},
+    {"title": "I Gotta Feeling", "artist": "The Black Eyed Peas", "album": "The E.N.D.", "url": "https://open.spotify.com/track/4qlLbKMBNDDJNnkFMFBqBi", "cover": null},
+    {"title": "Shake It Off", "artist": "Taylor Swift", "album": "1989", "url": "https://open.spotify.com/track/5W3cjX2J3tjhG8zb6u0qHn", "cover": null},
+    {"title": "Levitating", "artist": "Dua Lipa", "album": "Future Nostalgia", "url": "https://open.spotify.com/track/463CkQjx2Zk1yXoBuierM9", "cover": null},
+    {"title": "Blinding Lights", "artist": "The Weeknd", "album": "After Hours", "url": "https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b", "cover": null},
+    {"title": "Dynamite", "artist": "BTS", "album": "Dynamite", "url": "https://open.spotify.com/track/5QDLhrAOJJdNAmCTJ8xMyW", "cover": null},
+    {"title": "Sunflower", "artist": "Post Malone & Swae Lee", "album": "Spider-Man: Into the Spider-Verse", "url": "https://open.spotify.com/track/3KkXRkHbMCARz0aVfEt68P", "cover": null},
+    {"title": "Watermelon Sugar", "artist": "Harry Styles", "album": "Fine Line", "url": "https://open.spotify.com/track/6UelLqGlWMcVH1E5c4H7lY", "cover": null}
+  ],
+  "Sad": [
+    {"title": "Someone Like You", "artist": "Adele", "album": "21", "url": "https://open.spotify.com/track/1zwMYTA5nlNjZxYrvBB2pV", "cover": null},
+    {"title": "The Night We Met", "artist": "Lord Huron", "album": "Strange Trails", "url": "https://open.spotify.com/track/3hRV0jL3vUpRrcy398teAU", "cover": null},
+    {"title": "Skinny Love", "artist": "Bon Iver", "album": "For Emma, Forever Ago", "url": "https://open.spotify.com/track/4RVwu0g32PAqgUiJoXsdF8", "cover": null},
+    {"title": "Fix You", "artist": "Coldplay", "album": "X&Y", "url": "https://open.spotify.com/track/7LVHVU3tWfcxj5aiPFEW4Q", "cover": null},
+    {"title": "Hurt", "artist": "Johnny Cash", "album": "American IV", "url": "https://open.spotify.com/track/28cngnQkiLuAgNDmFr9KNY", "cover": null},
+    {"title": "Let Her Go", "artist": "Passenger", "album": "All the Little Lights", "url": "https://open.spotify.com/track/0xOeVMOz2fVg5BJY3N6akT", "cover": null},
+    {"title": "Liability", "artist": "Lorde", "album": "Melodrama", "url": "https://open.spotify.com/track/2dLLR6qlu5UJ5gk0dKz0h3", "cover": null},
+    {"title": "When the Party's Over", "artist": "Billie Eilish", "album": "Don't Smile at Me", "url": "https://open.spotify.com/track/43zdsphuZLzwA9k4DJhU0I", "cover": null},
+    {"title": "Tears in Heaven", "artist": "Eric Clapton", "album": "Rush OST", "url": null, "cover": null},
+    {"title": "The Sound of Silence", "artist": "Simon & Garfunkel", "album": "Wednesday Morning, 3 A.M.", "url": null, "cover": null},
+    {"title": "Creep", "artist": "Radiohead", "album": "Pablo Honey", "url": "https://open.spotify.com/track/70LcF31zb1H0PyJoS1Sx1r", "cover": null},
+    {"title": "All I Want", "artist": "Kodaline", "album": "In a Perfect World", "url": "https://open.spotify.com/track/2yLa0QULdQr6WYCgKnZYnO", "cover": null}
+  ],
+  "Angry": [
+    {"title": "Break Stuff", "artist": "Limp Bizkit", "album": "Significant Other", "url": null, "cover": null},
+    {"title": "Killing in the Name", "artist": "Rage Against the Machine", "album": "Rage Against the Machine", "url": "https://open.spotify.com/track/59WN2psjkt1tyaxjspN8fp", "cover": null},
+    {"title": "Given Up", "artist": "Linkin Park", "album": "Minutes to Midnight", "url": "https://open.spotify.com/track/2nLtzopw4rPReszdYBJU6h", "cover": null},
+    {"title": "Numb", "artist": "Linkin Park", "album": "Meteora", "url": "https://open.spotify.com/track/3TO7bbrUKrOSPGRTB5MeCz", "cover": null},
+    {"title": "In the End", "artist": "Linkin Park", "album": "Hybrid Theory", "url": "https://open.spotify.com/track/60a0Rd6pjrkxjPbaKzXjfq", "cover": null},
+    {"title": "Smells Like Teen Spirit", "artist": "Nirvana", "album": "Nevermind", "url": "https://open.spotify.com/track/5ghIJDpPoe3CfHMGu71E6T", "cover": null},
+    {"title": "Bulls on Parade", "artist": "Rage Against the Machine", "album": "Evil Empire", "url": "https://open.spotify.com/track/1wsRitfRRtWyEapl0q22o8", "cover": null},
+    {"title": "Chop Suey!", "artist": "System of a Down", "album": "Toxicity", "url": "https://open.spotify.com/track/2DlHlPMa4M17kufBvI2lEN", "cover": null},
+    {"title": "Lose Yourself", "artist": "Eminem", "album": "8 Mile OST", "url": "https://open.spotify.com/track/5Z01UMMf7V1o0MzF86s6WJ", "cover": null},
+    {"title": "Stronger", "artist": "Kanye West", "album": "Graduation", "url": "https://open.spotify.com/track/0j2T0R9dR9qdJYsB7ciXhf", "cover": null},
+    {"title": "Sabotage", "artist": "Beastie Boys", "album": "Ill Communication", "url": "https://open.spotify.com/track/3EjgfBMkMoNFBqGqbdMOFH", "cover": null},
+    {"title": "Cochise", "artist": "Audioslave", "album": "Audioslave", "url": null, "cover": null}
+  ],
+  "Relaxed": [
+    {"title": "Weightless", "artist": "Marconi Union", "album": "Weightless", "url": null, "cover": null},
+    {"title": "Clair de Lune", "artist": "Claude Debussy", "album": "Suite bergamasque", "url": null, "cover": null},
+    {"title": "Banana Pancakes", "artist": "Jack Johnson", "album": "In Between Dreams", "url": "https://open.spotify.com/track/3kxfsdsCpFgN412fpnW85Y", "cover": null},
+    {"title": "Better Together", "artist": "Jack Johnson", "album": "In Between Dreams", "url": "https://open.spotify.com/track/6UXCChSoO0uMnWwcQnhFsD", "cover": null},
+    {"title": "Holocene", "artist": "Bon Iver", "album": "Bon Iver, Bon Iver", "url": "https://open.spotify.com/track/7s25THrKz86DM225dOYwnr", "cover": null},
+    {"title": "The A Team", "artist": "Ed Sheeran", "album": "+", "url": "https://open.spotify.com/track/0aHQDHTOFnFJOFLDuW9e8y", "cover": null},
+    {"title": "Breathe (2 AM)", "artist": "Anna Nalick", "album": "Wreck of the Day", "url": null, "cover": null},
+    {"title": "Bloom", "artist": "The Paper Kites", "album": "Woodland", "url": "https://open.spotify.com/track/3yfqSUWxFvZELEM4PmlwIR", "cover": null},
+    {"title": "Comptine d'un autre été", "artist": "Yann Tiersen", "album": "Amélie OST", "url": null, "cover": null},
+    {"title": "Experience", "artist": "Ludovico Einaudi", "album": "In a Time Lapse", "url": "https://open.spotify.com/track/1BncfTJAWxrsxyT9culBrj", "cover": null},
+    {"title": "Sunset Lover", "artist": "Petit Biscuit", "album": "Presence", "url": "https://open.spotify.com/track/2RlgNHKcydI9sayD2Df2xp", "cover": null},
+    {"title": "Gymnopédie No.1", "artist": "Erik Satie", "album": "Gymnopédies", "url": null, "cover": null}
+  ],
+  "Neutral": [
+    {"title": "Clocks", "artist": "Coldplay", "album": "A Rush of Blood to the Head", "url": "https://open.spotify.com/track/0BCPKOYdS2jbQ8iyB56Zns", "cover": null},
+    {"title": "Yellow", "artist": "Coldplay", "album": "Parachutes", "url": "https://open.spotify.com/track/3AJwUDP919kvQ9QcozQPxg", "cover": null},
+    {"title": "Wonderwall", "artist": "Oasis", "album": "(What's the Story) Morning Glory?", "url": "https://open.spotify.com/track/7tFiyTwD0nx5a1eklYtX2J", "cover": null},
+    {"title": "Mr. Brightside", "artist": "The Killers", "album": "Hot Fuss", "url": "https://open.spotify.com/track/003vvx7Niy0yvhvHt4a14B", "cover": null},
+    {"title": "Somebody That I Used to Know", "artist": "Gotye ft. Kimbra", "album": "Making Mirrors", "url": "https://open.spotify.com/track/1qDrWA6lyx8cLECdZE7TV7", "cover": null},
+    {"title": "Pumped Up Kicks", "artist": "Foster the People", "album": "Torches", "url": "https://open.spotify.com/track/7w87IxuO7BDcJ3YUqCyMTT", "cover": null},
+    {"title": "Ho Hey", "artist": "The Lumineers", "album": "The Lumineers", "url": "https://open.spotify.com/track/7oK9VyNzrYvRFo7nQEYkWN", "cover": null},
+    {"title": "Riptide", "artist": "Vance Joy", "album": "Dream Your Life Away", "url": "https://open.spotify.com/track/4RHBmbFoFCnMhBMkMqFBMQ", "cover": null},
+    {"title": "Budapest", "artist": "George Ezra", "album": "Wanted on Voyage", "url": "https://open.spotify.com/track/6rvxjnnSFi7j7LBxMOBFCk", "cover": null},
+    {"title": "Take Me to Church", "artist": "Hozier", "album": "Hozier", "url": "https://open.spotify.com/track/1CS7Sd1u5tWkstBhpssyjP", "cover": null},
+    {"title": "Counting Stars", "artist": "OneRepublic", "album": "Native", "url": "https://open.spotify.com/track/2KHRENHQzTIQ001nlP9Gdc", "cover": null},
+    {"title": "Demons", "artist": "Imagine Dragons", "album": "Night Visions", "url": "https://open.spotify.com/track/4IWAyPf1KMq7JCyGeCjTeH", "cover": null}
+  ]
+}

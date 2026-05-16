@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taste Haven Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-animation"></div>
+  <header>
+    <h1 class="logo">Taste <span>Haven</span></h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-btn active">Home</a></li>
+        <li><a href="#menu" class="nav-btn">Menu</a></li>
+        <li><a href="#reservations" class="nav-btn">Reservations</a></li>
+        <li><a href="#events" class="nav-btn">Events</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h2>Welcome to <span>Taste Haven</span></h2>
+      <p>Experience fine dining with delightful flavors and a cozy ambiance.</p>
+      <button class="btn" onclick="scrollToSection('menu')">View Menu 🍽️</button>
+    </div>
+  </section>
+
+  <section id="menu" class="menu section">
+    <h2>Our Signature Dishes</h2>
+    <div class="menu-items">
+      <div class="card">
+        <img src="https://th.bing.com/th/id/OIP.20zFrqOFiBmOm76QUrz9RgHaLH?w=202&h=303&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3" alt="Grilled Chicken">
+        <h3>Grilled Chicken</h3>
+        <p>Served with creamy mashed potatoes and garden veggies.</p>
+      </div>
+      <div class="card">
+        <img src="https://th.bing.com/th/id/OIP.fS6rmewSHr-0ZB3dXp-11AHaH4?w=202&h=215&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3" alt="Pizza">
+        <h3>Margherita Pizza</h3>
+        <p>Classic delight with fresh mozzarella, basil & tomato sauce.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=400&q=80" alt="Pasta Alfredo">
+        <h3>Pasta Alfredo</h3>
+        <p>Creamy Alfredo sauce with herbs, garlic, and parmesan cheese.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reservations" class="section reservations">
+    <h2>Reserve Your Table</h2>
+    <form id="reservationForm" class="glass-card">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Email" required />
+      <input type="date" required />
+      <input type="time" required />
+      <button type="submit" class="btn">Reserve Now</button>
+    </form>
+  </section>
+
+  <section id="events" class="section events">
+    <h2>Upcoming Events</h2>
+    <ul>
+      <li>🎵<strong>Live Music Night</strong> — Every Friday 7 PM</li>
+      <li>🍷 <strong>Wine Tasting</strong> — October 15th</li>
+      <li>👨‍🍳 <strong>Chef’s Special Menu</strong> — October 25th</li>
+    </ul>
+  </section>
+
+  <footer> 
+    <p>© 2025 Taste Haven | Crafted with  by an CSE Student</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
